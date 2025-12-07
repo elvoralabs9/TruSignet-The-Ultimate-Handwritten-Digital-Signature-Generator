@@ -1,0 +1,7 @@
+{
+  "name": "TruSignet with Funtoo_bot",
+  "description": "Premium handwritten signature generator featuring Funtoo_bot, an AI assistant powered by Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
